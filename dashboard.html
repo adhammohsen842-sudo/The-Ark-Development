@@ -1,0 +1,141 @@
+{% extends "layout.html" %}
+
+{% block title %}Dashboard - The Ark Development{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <div class="container">
+        <h1 style="text-align: center; margin-bottom: 10px;">Welcome to Cairo, {{ current_user.full_name }}! 🎉</h1>
+        <p style="text-align: center; opacity: 0.9; margin-bottom: 40px;">Explore the beautiful Egyptian architecture</p>
+
+        <!-- Egyptian Buildings/Skyline -->
+        <div class="cairo-skyline">
+            <!-- Cairo Tower -->
+            <div class="building">
+                <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="35" y="50" width="30" height="150" fill="#d4a574" stroke="#2c3e50" stroke-width="2"/>
+                    <circle cx="50" cy="40" r="15" fill="#f39c12"/>
+                    <rect x="40" y="70" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="54" y="70" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="40" y="85" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="54" y="85" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="40" y="100" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="54" y="100" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="40" y="115" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="54" y="115" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="40" y="130" width="6" height="6" fill="#2c3e50"/>
+                    <rect x="54" y="130" width="6" height="6" fill="#2c3e50"/>
+                    <text x="50" y="190" text-anchor="middle" fill="white" font-size="10">Cairo Tower</text>
+                </svg>
+            </div>
+
+            <!-- Mosque Building -->
+            <div class="building">
+                <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="20" y="80" width="60" height="120" fill="#9b6b4a" stroke="#2c3e50" stroke-width="2"/>
+                    <polygon points="50,40 60,70 40,70" fill="#e74c3c"/>
+                    <polygon points="50,45 55,65 45,65" fill="#c0392b"/>
+                    <circle cx="35" cy="100" r="8" fill="#f39c12"/>
+                    <circle cx="65" cy="100" r="8" fill="#f39c12"/>
+                    <circle cx="35" cy="130" r="8" fill="#f39c12"/>
+                    <circle cx="65" cy="130" r="8" fill="#f39c12"/>
+                    <rect x="45" y="90" width="10" height="20" fill="#3a3a3a"/>
+                    <text x="50" y="190" text-anchor="middle" fill="white" font-size="10">Mosque</text>
+                </svg>
+            </div>
+
+            <!-- Ancient Pyramid (simplified) -->
+            <div class="building">
+                <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="50,30 15,150 85,150" fill="#c9956e" stroke="#7b4b3a" stroke-width="2"/>
+                    <polygon points="50,30 50,150 85,150" fill="#a67c52" opacity="0.7"/>
+                    <line x1="50" y1="30" x2="50" y2="150" stroke="#e8c54f" stroke-width="1" opacity="0.5"/>
+                    <text x="50" y="190" text-anchor="middle" fill="white" font-size="10">Pyramid</text>
+                </svg>
+            </div>
+
+            <!-- Modern Building -->
+            <div class="building">
+                <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="25" y="60" width="50" height="140" fill="#34495e" stroke="#2c3e50" stroke-width="2"/>
+                    <rect x="30" y="70" width="8" height="8" fill="#f39c12"/>
+                    <rect x="42" y="70" width="8" height="8" fill="#f39c12"/>
+                    <rect x="54" y="70" width="8" height="8" fill="#f39c12"/>
+                    <rect x="30" y="85" width="8" height="8" fill="#f39c12"/>
+                    <rect x="42" y="85" width="8" height="8" fill="#f39c12"/>
+                    <rect x="54" y="85" width="8" height="8" fill="#f39c12"/>
+                    <rect x="30" y="100" width="8" height="8" fill="#f39c12"/>
+                    <rect x="42" y="100" width="8" height="8" fill="#f39c12"/>
+                    <rect x="54" y="100" width="8" height="8" fill="#f39c12"/>
+                    <rect x="30" y="115" width="8" height="8" fill="#3498db"/>
+                    <rect x="42" y="115" width="8" height="8" fill="#3498db"/>
+                    <rect x="54" y="115" width="8" height="8" fill="#3498db"/>
+                    <rect x="30" y="130" width="8" height="8" fill="#3498db"/>
+                    <rect x="42" y="130" width="8" height="8" fill="#3498db"/>
+                    <rect x="54" y="130" width="8" height="8" fill="#3498db"/>
+                    <text x="50" y="190" text-anchor="middle" fill="white" font-size="10">Modern Building</text>
+                </svg>
+            </div>
+
+            <!-- Historic Palace -->
+            <div class="building">
+                <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="20" y="85" width="60" height="115" fill="#8b7355" stroke="#2c3e50" stroke-width="2"/>
+                    <polygon points="30,85 30,60 45,50 45,85" fill="#d4a574"/>
+                    <polygon points="70,85 70,60 55,50 55,85" fill="#d4a574"/>
+                    <circle cx="35" cy="110" r="6" fill="#f39c12"/>
+                    <circle cx="50" cy="110" r="6" fill="#f39c12"/>
+                    <circle cx="65" cy="110" r="6" fill="#f39c12"/>
+                    <circle cx="35" cy="130" r="6" fill="#f39c12"/>
+                    <circle cx="50" cy="130" r="6" fill="#f39c12"/>
+                    <circle cx="65" cy="130" r="6" fill="#f39c12"/>
+                    <text x="50" y="190" text-anchor="middle" fill="white" font-size="10">Palace</text>
+                </svg>
+            </div>
+        </div>
+
+        <!-- User Info -->
+        <div style="background: rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 20px; margin: 40px 0; backdrop-filter: blur(10px); border: 2px solid rgba(255, 255, 255, 0.3);">
+            <h3 style="margin-bottom: 15px;">Your Profile Information</h3>
+            <p><strong>Name:</strong> {{ current_user.full_name }}</p>
+            <p><strong>Username:</strong> {{ current_user.username }}</p>
+            <p><strong>Email:</strong> {{ current_user.email }}</p>
+            <p><strong>Nationality:</strong> 
+                {% if current_user.nationality.lower() == 'egyptian' %}
+                    🇪🇬 Egyptian
+                {% else %}
+                    🌍 Non-Egyptian
+                {% endif %}
+            </p>
+            <p><strong>Member Since:</strong> {{ current_user.created_at.strftime('%B %d, %Y') }}</p>
+        </div>
+
+        <!-- Tickets Section -->
+        <div class="tickets-section">
+            <h2 style="text-align: center; margin-bottom: 30px;">Your Conference Tickets</h2>
+            
+            {% if tickets %}
+                <div class="tickets-grid">
+                    {% for ticket in tickets %}
+                        <div class="ticket-card">
+                            <h3>🎫 Conference Ticket</h3>
+                            <p><strong>Ticket Type:</strong> {{ ticket.ticket_type }}</p>
+                            <p><strong>Price:</strong> {{ ticket.price }} {{ ticket.currency }}</p>
+                            <p><strong>Purchase Date:</strong> {{ ticket.purchase_date.strftime('%B %d, %Y') }}</p>
+                            <div class="ticket-number">
+                                <strong>Ticket #:</strong><br>{{ ticket.ticket_number }}
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <p style="text-align: center; opacity: 0.9; margin: 30px 0;">You don't have any tickets yet. <a href="{{ url_for('buy_ticket') }}" style="color: #f39c12; text-decoration: none; font-weight: bold;">Buy one now!</a></p>
+            {% endif %}
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="{{ url_for('buy_ticket') }}" class="btn-primary">Get Your Ticket Today</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

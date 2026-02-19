@@ -1,0 +1,59 @@
+{% extends "layout.html" %}
+
+{% block title %}Buy Ticket - The Ark Development{% endblock %}
+
+{% block content %}
+<div class="container" style="max-width: 600px; margin: 40px auto;">
+    <div style="background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        <h2 style="color: #2c3e50; text-align: center; margin-bottom: 30px;">Conference Ticket Purchase</h2>
+
+        <div style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%); color: white; padding: 30px; border-radius: 10px; margin-bottom: 30px; text-align: center;">
+            <h3 style="margin-bottom: 10px;">Your Ticket Price</h3>
+            <p style="font-size: 2.5rem; font-weight: bold; margin: 20px 0;">{{ ticket_price }}</p>
+            <p style="margin: 10px 0;">
+                {% if current_user.nationality.lower() == 'egyptian' %}
+                    🇪🇬 Egyptian Rate
+                {% else %}
+                    🌍 International Rate
+                {% endif %}
+            </p>
+        </div>
+
+        <div style="background: #f0f0f0; padding: 20px; border-radius: 10px; margin-bottom: 30px;">
+            <h4 style="color: #2c3e50; margin-bottom: 15px;">What's Included:</h4>
+            <ul style="list-style: none; padding: 0;">
+                <li style="padding: 8px 0; color: #555;">✓ Full conference access</li>
+                <li style="padding: 8px 0; color: #555;">✓ All sessions and workshops</li>
+                <li style="padding: 8px 0; color: #555;">✓ Networking events</li>
+                <li style="padding: 8px 0; color: #555;">✓ Conference materials</li>
+                <li style="padding: 8px 0; color: #555;">✓ Lunch & refreshments</li>
+                <li style="padding: 8px 0; color: #555;">✓ Certificate of attendance</li>
+            </ul>
+        </div>
+
+        <form method="POST">
+            <div style="background: #fff3cd; border: 1px solid #ffc107; color: #856404; padding: 15px; border-radius: 5px; margin-bottom: 20px;">
+                <strong>Confirm Purchase:</strong><br>
+                <p style="margin: 10px 0 0 0; font-size: 0.95rem;">You will be charged {{ ticket_price }} for this conference ticket. Your unique ticket number will be generated upon purchase.</p>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">
+                Complete Purchase
+            </button>
+
+            <a href="{{ url_for('dashboard') }}" style="display: block; text-align: center; margin-top: 15px; color: #7f8c8d; text-decoration: none;">
+                Continue Shopping
+            </a>
+        </form>
+    </div>
+
+    <div style="margin-top: 40px; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+        <h3 style="color: #2c3e50; margin-bottom: 15px;">Conference Details</h3>
+        <p><strong>Event:</strong> The Ark Development Conference 2026</p>
+        <p><strong>Date:</strong> March 15-17, 2026</p>
+        <p><strong>Location:</strong> Cairo, Egypt</p>
+        <p><strong>Duration:</strong> 3 Days</p>
+        <p style="color: #27ae60; margin-top: 15px;"><strong>✓ Your ticket will be delivered to your registered email address</strong></p>
+    </div>
+</div>
+{% endblock %}
